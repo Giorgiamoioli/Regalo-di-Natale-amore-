@@ -1,4 +1,4 @@
-# FILAMENT.EXE v3.2
+# FILAMENT.EXE v3.4
 Il regalo digitale e copilota per PLA/PETG sulla Creality Ender-3 V2 Neo.
 
 ## Uso
@@ -12,14 +12,14 @@ Apri http://localhost:8000.
 - Selezione immediata PLA/PETG, guide pratiche e profili personalizzabili.
 - Salvataggio dei profili nel browser e copia testuale; nessun controllo fisico della stampante.
 - Selettore per destinazione d'uso e avvisi per applicazioni critiche.
-- Troubleshooting, calcolatore di costo/consumo/residuo, missione segreta facoltativa.
+- Troubleshooting, libreria progetti con immagini illustrative locali e missione segreta facoltativa.
 - Interfaccia responsive, con navigazione mobile, sezioni espandibili e nessuno sblocco obbligatorio.
 
 ## File
 - `index.html` — struttura e contenuti.
 - `styles.css` — design e responsive.
 - `app.js` — logica e interazioni.
-- `tests/logic.test.cjs` — test di calcolo, validazione e raccomandazioni.
+- `tests/logic.test.cjs` — test di validazione e raccomandazioni.
 
 Esegui i test: `node --test tests/logic.test.cjs`. Nessun pacchetto da installare.
 
