@@ -7,34 +7,32 @@
   <meta name="description" content="Due bobine, infinite idee. Il tuo copilota per PLA e PETG sulla Ender-3 V2 Neo.">
   <title>FILAMENT.EXE — Il tuo copilota di stampa 3D</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=3.1">
+  <script defer src="app.js?v=3.1"></script>
 </head>
 <body>
   <a class="skip" href="#materiali">Vai ai materiali</a>
   <header class="topbar"><div class="wrap header-inner">
     <a class="brand" href="#home"><span class="brand-icon" aria-hidden="true">F</span> FILAMENT<span>.EXE</span></a>
-    <nav aria-label="Navigazione"><a href="#materiali">Materiali</a><a href="#profilo">Profilo</a><a href="#diagnosi">Problemi</a><a href="#costi">Costi</a></nav>
+    <nav aria-label="Navigazione rapida"><a href="#materiali"><span aria-hidden="true">◉</span>Materiali</a><a href="#profilo"><span aria-hidden="true">☷</span>Profilo</a><a href="#selettore"><span aria-hidden="true">↔</span>Scelta</a><a href="#diagnosi"><span aria-hidden="true">+</span>SOS</a><a href="#costi"><span aria-hidden="true">€</span>Costi</a></nav>
   </div></header>
   <main class="wrap" id="home">
     <section class="hero">
       <div class="machine-label"><span class="dot"></span> Creality Ender-3 V2 Neo</div>
       <h1>Due bobine.<br><em>Infinite idee.</em></h1>
-      <p class="intro">Il tuo copilota di stampa 3D. Scegli il materiale, prepara la stampa e vai a creare cose che probabilmente «servivano davvero».</p>
+      <p class="intro">Scegli, configura e stampa. Anche quelle cose che «servivano davvero».</p>
     </section>
     <section id="materiali" aria-labelledby="materials-title">
       <div class="section-heading"><h2 id="materials-title">Con cosa stampiamo?</h2><a href="#selettore" class="inline-link">Aiutami a scegliere ↗</a></div>
       <div class="material-grid">
         <article class="material pla">
           <div class="material-top"><span class="material-code">PLA</span><span class="reel" aria-hidden="true"><i></i></span></div>
-          <h3>Il creativo.</h3><p>Per idee brillanti e draghi assolutamente necessari.</p>
-          <dl><div><dt>Ideale per</dt><dd>Miniature, decorazioni, prototipi</dd></div><div><dt>Punto forte</dt><dd>Facilità e dettagli</dd></div></dl>
+          <h3>Il creativo.</h3><p><strong>Facile e preciso.</strong> Miniature, decorazioni e draghi assolutamente necessari.</p>
           <button type="button" class="select-material" data-material="PLA">Usa PLA <span aria-hidden="true">↗</span></button>
         </article>
         <article class="material petg">
           <div class="material-top"><span class="material-code">PETG</span><span class="reel" aria-hidden="true"><i></i></span></div>
-          <h3>Il costruttore.</h3><p>Quando «amore, mi serve davvero» è quasi vero.</p>
-          <dl><div><dt>Ideale per</dt><dd>Accessori, contenitori, supporti non critici</dd></div><div><dt>Punto forte</dt><dd>Tenacità e umidità</dd></div></dl>
+          <h3>Il costruttore.</h3><p><strong>Tenace e versatile.</strong> Accessori, contenitori e supporti non critici.</p>
           <button type="button" class="select-material" data-material="PETG">Usa PETG <span aria-hidden="true">↗</span></button>
         </article>
       </div>
@@ -42,31 +40,30 @@
     <section id="profilo" aria-labelledby="profile-title" class="section">
       <div class="section-heading"><div><p class="kicker">PREPARA LA STAMPA</p><h2 id="profile-title">Impostazioni e profilo</h2></div><div class="tabs" aria-label="Materiale attivo"><button data-tab="PLA" aria-pressed="true">PLA</button><button data-tab="PETG" aria-pressed="false">PETG</button></div></div>
       <div id="guide" class="guide panel" aria-live="polite"></div>
-      <div class="panel profile-panel">
-        <div class="section-heading"><h3>Il tuo profilo <span id="profile-material">PLA</span></h3><button class="text-btn" type="button" id="reset-profile">Ripristina</button></div>
-        <p>Personalizzalo con le specifiche della bobina e del tuo hardware. I riferimenti sono indicativi, non preset garantiti.</p>
+      <details class="panel profile-panel collapsible" id="profile-editor"><summary><span><strong>Configura il tuo profilo <span id="profile-material">PLA</span></strong><small>Temperatura, velocità e salvataggio</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="expand-body">
+        <div class="section-heading"><h3>Impostazioni personalizzate</h3><button class="text-btn" type="button" id="reset-profile">Ripristina</button></div>
+        <p>Compila i valori usando <strong>l’etichetta della bobina</strong> e i limiti della tua stampante.</p>
         <form id="profile-form" novalidate>
-          <div class="fields">
+          <h4 class="form-subhead">Temperature</h4><div class="fields profile-fields">
             <label>Ugello <span>°C</span><input name="nozzle" inputmode="decimal" placeholder="Da etichetta" required></label>
             <label>Piatto <span>°C</span><input name="bed" inputmode="decimal" placeholder="Da etichetta" required></label>
-            <label>Velocità <span>mm/s</span><input name="speed" inputmode="decimal" placeholder="Es. 40" required></label>
+            <label>Limite termico verificato <span>°C</span><input name="limit" inputmode="decimal" placeholder="Dal produttore" required></label></div><h4 class="form-subhead">Parametri di stampa</h4><div class="fields profile-fields"><label>Velocità <span>mm/s</span><input name="speed" inputmode="decimal" placeholder="Es. 40" required></label>
             <label>Ventola pezzo <span>%</span><input name="fan" inputmode="decimal" placeholder="0–100" required></label>
             <label>Diametro ugello <span>mm</span><input name="diameter" inputmode="decimal" placeholder="Es. 0,4" required></label>
-            <label>Limite termico verificato <span>°C</span><input name="limit" inputmode="decimal" placeholder="Dal produttore" required></label>
           </div>
           <label>Note sulla bobina<textarea name="notes" rows="2" maxlength="1000" placeholder="Marca, colore, risultati dei test…"></textarea></label>
           <label class="check"><input type="checkbox" name="verified"> Ho verificato la compatibilità con l'etichetta, i limiti dell'hotend e la superficie di stampa.</label>
-          <p class="note">Il modulo non accetta valori oltre 240 °C per prudenza con la configurazione originale; usa sempre il limite raccomandato effettivo, anche se inferiore. Non invia comandi alla stampante.</p>
+          <p class="safety-note"><strong>Limite di prudenza del modulo: 240 °C.</strong> Rispetta sempre il limite raccomandato per il tuo hardware, anche se inferiore. Nessun comando viene inviato alla stampante.</p>
           <div class="actions"><button type="submit" class="primary">Salva profilo</button><button type="button" id="copy-profile" class="secondary">Copia impostazioni</button></div>
           <p id="profile-status" class="feedback" role="status"></p><pre id="profile-output" hidden></pre>
         </form>
-      </div>
+      </div></details>
     </section>
     <section id="selettore" class="section" aria-labelledby="selector-title">
       <div class="section-heading"><div><p class="kicker">SELETTORE</p><h2 id="selector-title">PLA o PETG? Facciamo un check.</h2></div></div>
-      <div class="panel"><p>Rispondi a quattro domande veloci. Niente interrogazione a sorpresa, promesso.</p>
+      <div class="panel selector-panel"><p>Quattro domande. <strong>Un consiglio su misura.</strong></p>
         <form id="selector-form">
-          <div class="fields">
+          <div class="fields selector-fields">
             <label>Cosa stampi?<select name="purpose"><option value="decorative">Decorazione, miniatura o gadget</option><option value="functional">Accessori funzionali</option></select></label>
             <label>Dove starà?<select name="environment"><option value="indoor">In casa</option><option value="outdoor">All'aperto</option><option value="hot">Molto caldo / auto al sole</option></select></label>
             <label>Quanto sarà sollecitato?<select name="stress"><option value="none">Poco o niente</option><option value="moderate">Urti o sollecitazioni moderate</option><option value="critical">Carichi elevati / sicurezza</option></select></label>
@@ -77,19 +74,19 @@
       </div>
     </section>
     <section id="diagnosi" class="section">
-      <div class="section-heading"><div><p class="kicker">SOS STAMPA</p><h2>La stampa fa i capricci?</h2></div></div><p>Seleziona il sintomo. Cambia una sola variabile alla volta e prova una stampa piccola.</p>
+      <div class="section-heading"><div><p class="kicker">SOS STAMPA</p><h2>La stampa fa i capricci?</h2></div></div><p>Seleziona il sintomo. <strong>Cambia una sola variabile alla volta.</strong></p>
       <div id="troubleshooting" class="accordion"></div>
     </section>
     <section id="costi" class="section">
       <div class="section-heading"><div><p class="kicker">CALCOLATORE</p><h2>Quanto costa il prossimo capolavoro?</h2></div></div>
       <div class="cost-grid panel"><form id="cost-form" novalidate>
-        <div class="fields"><label>Prezzo bobina <span>€</span><input name="price" inputmode="decimal" placeholder="Es. 22,90" required></label><label>Peso netto bobina <span>g</span><input name="weight" inputmode="decimal" value="1000" required></label><label>Consumo da slicer <span>g</span><input name="grams" inputmode="decimal" placeholder="Es. 48" required></label><label>Margine scarti <span>%</span><input name="waste" inputmode="decimal" value="0"></label><label>Filamento residuo noto <span>g (opzionale)</span><input name="remaining" inputmode="decimal" placeholder="Se lo conosci"></label></div>
-        <button class="primary" type="submit">Calcola costo materiale</button><p class="note">Esclusi energia, tempo e usura. Se lo slicer include già scarti e supporti, non contarli due volte.</p>
+        <div class="fields cost-fields"><label>Prezzo bobina <span>€</span><input name="price" inputmode="decimal" placeholder="Es. 22,90" required></label><label>Peso netto bobina <span>g</span><input name="weight" inputmode="decimal" value="1000" required></label><label>Consumo da slicer <span>g</span><input name="grams" inputmode="decimal" placeholder="Es. 48" required></label></div><details class="optional-fields"><summary>Scarti e filamento residuo <span aria-hidden="true">+</span></summary><div class="fields"><label>Margine scarti <span>%</span><input name="waste" inputmode="decimal" value="0"></label><label>Filamento residuo noto <span>g</span><input name="remaining" inputmode="decimal" placeholder="Se lo conosci"></label></div></details>
+        <button class="primary" type="submit">Calcola costo materiale</button><p class="note">Solo costo del materiale. <strong>Non contare gli scarti due volte.</strong></p>
       </form><div class="cost-results" aria-live="polite"><p class="kicker">COSTO STIMATO</p><strong id="cost-value">— €</strong><dl><div><dt>Consumo totale</dt><dd id="used-value">— g</dd></div><div><dt>Filamento restante</dt><dd id="remaining-value">— g</dd></div></dl><p id="cost-feedback" class="feedback">Inserisci i dati per vedere la stima.</p></div></div>
     </section>
-    <section id="stampante" class="section machine panel"><div><p class="kicker">LA TUA MACCHINA</p><h2>Ender-3 V2 Neo</h2><p>Estrusore Bowden, CR Touch e piatto magnetico in acciaio da molle con superficie PC. La guida non controlla fisicamente la stampante.</p></div><div class="machine-data"><strong>220 × 220 × 250</strong><span>mm · volume di stampa</span><a class="inline-link" href="https://www.creality.com/products/ender-3-v2-neo-3d-printer" target="_blank" rel="noopener noreferrer">Specifiche ufficiali ↗</a></div></section>
+    <details id="stampante" class="section panel collapsible machine-compact"><summary><span><strong>La tua Ender-3 V2 Neo</strong><small>Specifiche della stampante</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="expand-body machine-data"><strong>220 × 220 × 250 mm</strong><span>Volume di stampa</span><ul><li><strong>Estrusore:</strong> Bowden</li><li><strong>Livellamento:</strong> CR Touch</li><li><strong>Piatto:</strong> magnetico in acciaio da molle, superficie PC</li></ul><p>La guida non controlla fisicamente la stampante.</p><a class="inline-link" href="https://www.creality.com/products/ender-3-v2-neo-3d-printer" target="_blank" rel="noopener noreferrer">Specifiche ufficiali ↗</a></div></details>
     <details class="love"><summary>Missione segreta 🔒 <span aria-hidden="true">+</span></summary><p><strong>OPERAZIONE: SORPRENDI LA TUA RAGAZZA.</strong></p><p>Ora che hai due bobine nuove, hai una sola missione davvero importante: stampa qualcosa per me. Cosa? Sceglilo tu. Deve essere una sorpresa, quindi niente spoiler.</p><p>Ricompensa: amore eterno. E forse il permesso di comprare un'altra bobina. ❤️</p></details>
-    <footer><span>FILAMENT.EXE</span><p>Fatto con amore. Nessun drago articolato è stato maltrattato.</p><span>v3.0</span></footer>
+    <footer><span>FILAMENT.EXE</span><p>Fatto con amore. Nessun drago articolato è stato maltrattato.</p><span>v3.1</span></footer>
   </main>
   <noscript><p class="wrap">Abilita JavaScript per utilizzare i profili, il selettore e il calcolatore.</p></noscript>
 </body>
