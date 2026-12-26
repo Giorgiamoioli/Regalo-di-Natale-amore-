@@ -66,3 +66,6 @@ input:not([type=checkbox]),textarea,select{background:#131b24;border-color:#4655
 .step-cards button[aria-pressed=true]{border-color:#c6f58a;background:#c6f58a1f}
 .step-nav{margin:12px 8px 0 0;text-align:center}
 #selector-form [hidden]{display:none!important}
+
+.idea-category .project-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;align-items:flex-start}
+.idea-category .project-grid>.project-card{flex:0 0 min(82%,320px);scroll-snap-align:start}
