@@ -7,7 +7,8 @@ Landing page regalo in italiano per una Creality Ender-3 V2 Neo, con due filamen
 - Sblocco progressivo delle due bobine.
 - Pannello informativo della stampante.
 - Selettore del filamento **senza API**: quattro filtri con indicazioni motivate e casi in cui serve cautela.
-- Missioni e premio finale.
+- Diario di bordo responsive con tre tappe, progresso persistente e collegamento alla prossima sezione.
+- Missioni facoltative e premio finale accessibile anche senza completarle.
 - Salvataggio locale di sblocchi, missioni e materiale attivo.
 - Nessuna libreria, server o dipendenza esterna.
 
