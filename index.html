@@ -7,8 +7,8 @@
   <meta name="description" content="Due bobine, infinite idee. Il tuo copilota per PLA e PETG sulla Ender-3 V2 Neo.">
   <title>FILAMENT.EXE — Il tuo copilota di stampa 3D</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=3.4">
-  <script defer src="app.js?v=3.4"></script>
+  <link rel="stylesheet" href="styles.css?v=3.5">
+  <script defer src="app.js?v=3.5"></script>
 </head>
 <body>
   <a class="skip" href="#materiali">Vai ai materiali</a>
@@ -26,23 +26,23 @@
       <div class="section-heading"><h2 id="materials-title">Con cosa stampiamo?</h2><a href="#selettore" class="inline-link">Aiutami a scegliere ↗</a></div>
       <div class="material-grid">
         <article class="material pla">
-          <div class="material-top"><span class="material-code">PLA</span><span class="reel" aria-hidden="true"><i></i></span></div>
-          <h3>Il creativo.</h3><p><strong>Facile e preciso.</strong> Miniature, decorazioni e draghi assolutamente necessari.</p>
-          <button type="button" class="select-material" data-material="PLA">Usa PLA <span aria-hidden="true">↗</span></button>
+          <div class="material-top"><span class="material-code">PLA+</span><span class="reel" aria-hidden="true"><i></i></span></div>
+          <h3>Il creativo.</h3><p class="spool-label"><strong>Creality Ender PLA+ Rainbow</strong><br>Multicolore · 1 kg · Ø 1,75 mm</p><p><strong>Facile e preciso.</strong> Miniature, decorazioni e draghi assolutamente necessari.</p>
+          <button type="button" class="select-material" data-material="PLA">Usa PLA+ <span aria-hidden="true">↗</span></button>
         </article>
         <article class="material petg">
           <div class="material-top"><span class="material-code">PETG</span><span class="reel" aria-hidden="true"><i></i></span></div>
-          <h3>Il costruttore.</h3><p><strong>Tenace e versatile.</strong> Accessori, contenitori e supporti non critici.</p>
+          <h3>Il costruttore.</h3><p class="spool-label"><strong>Creality CR-PETG</strong><br>Nero · 1 kg · Ø 1,75 mm</p><p><strong>Tenace e versatile.</strong> Accessori, contenitori e supporti non critici.</p>
           <button type="button" class="select-material" data-material="PETG">Usa PETG <span aria-hidden="true">↗</span></button>
         </article>
       </div>
     </section>
     <section id="profilo" aria-labelledby="profile-title" class="section">
-      <div class="section-heading"><div><p class="kicker">PREPARA LA STAMPA</p><h2 id="profile-title">Impostazioni e profilo</h2></div><div class="tabs" aria-label="Materiale attivo"><button data-tab="PLA" aria-pressed="true">PLA</button><button data-tab="PETG" aria-pressed="false">PETG</button></div></div>
+      <div class="section-heading"><div><p class="kicker">PREPARA LA STAMPA</p><h2 id="profile-title">Impostazioni e profilo</h2></div><div class="tabs" aria-label="Materiale attivo"><button data-tab="PLA" aria-pressed="true">PLA+</button><button data-tab="PETG" aria-pressed="false">PETG</button></div></div>
       <div id="guide" class="guide panel" aria-live="polite"></div>
-      <details class="panel profile-panel collapsible" id="profile-editor"><summary><span><strong>Configura il tuo profilo <span id="profile-material">PLA</span></strong><small>Temperatura, velocità e salvataggio locale</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="expand-body">
+      <details class="panel profile-panel collapsible" id="profile-editor"><summary><span><strong>Configura il tuo profilo <span id="profile-material">PLA+</span></strong><small>Temperatura, velocità e salvataggio locale</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="expand-body">
         <div class="section-heading"><h3>Impostazioni personalizzate</h3><button class="text-btn" type="button" id="reset-profile">Ripristina</button></div>
-        <p>Compila i valori usando <strong>l’etichetta della bobina</strong> e i limiti della tua stampante. Il profilo resta sul tuo browser: nessun account o sincronizzazione.</p>
+        <p>Prendi spunto dai valori della tua bobina qui sopra e verifica <strong>l’etichetta e i limiti della stampante</strong>. Il profilo resta sul tuo browser: nessun account o sincronizzazione.</p>
         <form id="profile-form" novalidate>
           <h4 class="form-subhead">Temperature</h4><div class="fields profile-fields">
             <label>Ugello <span>°C</span><input name="nozzle" inputmode="decimal" placeholder="Da etichetta" required></label>
@@ -100,8 +100,8 @@
     </section>
     <details id="stampante" class="section panel collapsible machine-compact"><summary><span><strong>La tua Ender-3 V2 Neo</strong><small>Specifiche della stampante</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="expand-body machine-data"><strong>220 × 220 × 250 mm</strong><span>Volume di stampa</span><ul><li><strong>Estrusore:</strong> Bowden</li><li><strong>Livellamento:</strong> CR Touch</li><li><strong>Piatto:</strong> magnetico in acciaio da molle, superficie PC</li></ul><p>La guida non controlla fisicamente la stampante.</p><a class="inline-link" href="https://www.creality.com/products/ender-3-v2-neo-3d-printer" target="_blank" rel="noopener noreferrer">Specifiche ufficiali ↗</a></div></details>
     <details class="love"><summary>Missione segreta 🔒 <span aria-hidden="true">+</span></summary><p><strong>OPERAZIONE: SORPRENDI LA TUA RAGAZZA.</strong></p><p>Ora che hai due bobine nuove, hai una sola missione davvero importante: stampa qualcosa per me. Cosa? Sceglilo tu. Deve essere una sorpresa, quindi niente spoiler.</p><p>Ricompensa: amore eterno. E forse il permesso di comprare un'altra bobina. ❤️</p></details>
-    <footer><span>FILAMENT.EXE</span><p>Fatto con amore. Nessun drago articolato è stato maltrattato.</p><span>v3.4</span></footer>
+    <footer><span>FILAMENT.EXE</span><p>Fatto con amore. Nessun drago articolato è stato maltrattato.</p><span>v3.5</span></footer>
   </main>
-  <noscript><p class="wrap">Abilita JavaScript per utilizzare i profili, il selettore e il calcolatore.</p></noscript>
+  <noscript><p class="wrap">Abilita JavaScript per utilizzare i profili e il selettore.</p></noscript>
 </body>
 </html>
