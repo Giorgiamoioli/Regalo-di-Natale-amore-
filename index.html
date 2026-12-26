@@ -40,9 +40,9 @@
     <section id="profilo" aria-labelledby="profile-title" class="section">
       <div class="section-heading"><div><p class="kicker">PREPARA LA STAMPA</p><h2 id="profile-title">Impostazioni e profilo</h2></div><div class="tabs" aria-label="Materiale attivo"><button data-tab="PLA" aria-pressed="true">PLA</button><button data-tab="PETG" aria-pressed="false">PETG</button></div></div>
       <div id="guide" class="guide panel" aria-live="polite"></div>
-      <details class="panel profile-panel collapsible" id="profile-editor"><summary><span><strong>Configura il tuo profilo <span id="profile-material">PLA</span></strong><small>Temperatura, velocità e salvataggio</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="expand-body">
+      <details class="panel profile-panel collapsible" id="profile-editor"><summary><span><strong>Configura il tuo profilo <span id="profile-material">PLA</span></strong><small>Temperatura, velocità e salvataggio locale</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="expand-body">
         <div class="section-heading"><h3>Impostazioni personalizzate</h3><button class="text-btn" type="button" id="reset-profile">Ripristina</button></div>
-        <p>Compila i valori usando <strong>l’etichetta della bobina</strong> e i limiti della tua stampante.</p>
+        <p>Compila i valori usando <strong>l’etichetta della bobina</strong> e i limiti della tua stampante. Il profilo resta sul tuo browser: nessun account o sincronizzazione.</p>
         <form id="profile-form" novalidate>
           <h4 class="form-subhead">Temperature</h4><div class="fields profile-fields">
             <label>Ugello <span>°C</span><input name="nozzle" inputmode="decimal" placeholder="Da etichetta" required></label>
@@ -54,7 +54,7 @@
           <label>Note sulla bobina<textarea name="notes" rows="2" maxlength="1000" placeholder="Marca, colore, risultati dei test…"></textarea></label>
           <label class="check"><input type="checkbox" name="verified"> Ho verificato la compatibilità con l'etichetta, i limiti dell'hotend e la superficie di stampa.</label>
           <p class="safety-note"><strong>Limite di prudenza del modulo: 240 °C.</strong> Rispetta sempre il limite raccomandato per il tuo hardware, anche se inferiore. Nessun comando viene inviato alla stampante.</p>
-          <div class="actions"><button type="submit" class="primary">Salva profilo</button><button type="button" id="copy-profile" class="secondary">Copia impostazioni</button></div>
+          <div class="actions"><button type="submit" class="primary">Salva sul dispositivo</button><button type="button" id="copy-profile" class="secondary">Copia impostazioni</button></div>
           <p id="profile-status" class="feedback" role="status"></p><pre id="profile-output" hidden></pre>
         </form>
       </div></details>
@@ -86,7 +86,7 @@
     </section>
     <details id="stampante" class="section panel collapsible machine-compact"><summary><span><strong>La tua Ender-3 V2 Neo</strong><small>Specifiche della stampante</small></span><span class="chevron" aria-hidden="true">⌄</span></summary><div class="expand-body machine-data"><strong>220 × 220 × 250 mm</strong><span>Volume di stampa</span><ul><li><strong>Estrusore:</strong> Bowden</li><li><strong>Livellamento:</strong> CR Touch</li><li><strong>Piatto:</strong> magnetico in acciaio da molle, superficie PC</li></ul><p>La guida non controlla fisicamente la stampante.</p><a class="inline-link" href="https://www.creality.com/products/ender-3-v2-neo-3d-printer" target="_blank" rel="noopener noreferrer">Specifiche ufficiali ↗</a></div></details>
     <details class="love"><summary>Missione segreta 🔒 <span aria-hidden="true">+</span></summary><p><strong>OPERAZIONE: SORPRENDI LA TUA RAGAZZA.</strong></p><p>Ora che hai due bobine nuove, hai una sola missione davvero importante: stampa qualcosa per me. Cosa? Sceglilo tu. Deve essere una sorpresa, quindi niente spoiler.</p><p>Ricompensa: amore eterno. E forse il permesso di comprare un'altra bobina. ❤️</p></details>
-    <footer><span>FILAMENT.EXE</span><p>Fatto con amore. Nessun drago articolato è stato maltrattato.</p><span>v3.1</span></footer>
+    <footer><span>FILAMENT.EXE</span><p>Fatto con amore. Nessun drago articolato è stato maltrattato.</p><span>v3.2</span></footer>
   </main>
   <noscript><p class="wrap">Abilita JavaScript per utilizzare i profili, il selettore e il calcolatore.</p></noscript>
 </body>

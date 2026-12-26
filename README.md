@@ -1,4 +1,4 @@
-# FILAMENT.EXE v3.0
+# FILAMENT.EXE v3.2
 Il regalo digitale e copilota per PLA/PETG sulla Creality Ender-3 V2 Neo.
 
 ## Uso
@@ -12,8 +12,8 @@ Apri http://localhost:8000.
 - Selezione immediata PLA/PETG, guide pratiche e profili personalizzabili.
 - Salvataggio dei profili nel browser e copia testuale; nessun controllo fisico della stampante.
 - Selettore per destinazione d'uso e avvisi per applicazioni critiche.
-- Troubleshooting, calcolatore di costo/consumo/residuo, dedica facoltativa.
-- Interfaccia responsive, senza missioni, caricamenti o sblocchi obbligatori.
+- Troubleshooting, calcolatore di costo/consumo/residuo, missione segreta facoltativa.
+- Interfaccia responsive, con navigazione mobile, sezioni espandibili e nessuno sblocco obbligatorio.
 
 ## File
 - `index.html` — struttura e contenuti.
@@ -24,7 +24,7 @@ Apri http://localhost:8000.
 Esegui i test: `node --test tests/logic.test.cjs`. Nessun pacchetto da installare.
 
 ## Pubblicazione
-Il repository è privato. GitHub Pages dipende dal piano e dalle impostazioni della proprietà; il caricamento del codice non equivale alla pubblicazione del sito. Non è necessario Lovable. La versione originale rimane nella cronologia Git e nello ZIP già presente.
+Il repository è pubblico e GitHub Pages pubblica automaticamente il branch main. [Sito](https://giorgiamoioli.github.io/Regalo-di-Natale-amore-/). Non è necessario Lovable né alcun backend, database, account o integrazione. I collegamenti Creality sono semplici riferimenti facoltativi. La versione originale rimane nella cronologia Git e nello ZIP già presente.
 
 ## Nota tecnica
 Riferimenti generici, non profili garantiti. Verifica prima etichetta, limiti raccomandati dell'hotend reale, compatibilità del piatto e ventilazione. Il modulo applica limiti di prudenza propri e non controlla fisicamente l'hardware. La marca delle due bobine non è nota. I dati dei profili sono salvati solo sul dispositivo, non sincronizzati.
