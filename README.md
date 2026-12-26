@@ -1,24 +1,32 @@
-# FILAMENT.EXE
+# FILAMENT.EXE v3.0
+Il regalo digitale e copilota per PLA/PETG sulla Creality Ender-3 V2 Neo.
 
-Landing page regalo in italiano per una Creality Ender-3 V2 Neo, con due filamenti PLA/PETG.
+## Uso
+Apri `index.html` in un browser moderno. Non richiede installazione, API o servizi esterni. Per un server di sviluppo:
+```sh
+python3 -m http.server 8000
+```
+Apri http://localhost:8000.
 
-## Funzionalità
-- Introduzione a terminale saltabile.
-- Sblocco progressivo delle due bobine.
-- Pannello informativo della stampante.
-- Selettore del filamento **senza API**: quattro filtri con indicazioni motivate e casi in cui serve cautela.
-- Diario di bordo responsive con tre tappe, progresso persistente e collegamento alla prossima sezione.
-- Missioni facoltative e premio finale accessibile anche senza completarle.
-- Salvataggio locale di sblocchi, missioni e materiale attivo.
-- Nessuna libreria, server o dipendenza esterna.
+## Cosa include
+- Selezione immediata PLA/PETG, guide pratiche e profili personalizzabili.
+- Salvataggio dei profili nel browser e copia testuale; nessun controllo fisico della stampante.
+- Selettore per destinazione d'uso e avvisi per applicazioni critiche.
+- Troubleshooting, calcolatore di costo/consumo/residuo, dedica facoltativa.
+- Interfaccia responsive, senza missioni, caricamenti o sblocchi obbligatori.
 
-## Come usarla
-Apri `index.html` in un browser oppure carica `index.html` e `favicon.svg` nella radice di un repository GitHub e abilita GitHub Pages da **Settings → Pages → Deploy from a branch → main / (root)**.
+## File
+- `index.html` — struttura e contenuti.
+- `styles.css` — design e responsive.
+- `app.js` — logica e interazioni.
+- `tests/logic.test.cjs` — test di calcolo, validazione e raccomandazioni.
 
-L'eventuale URL pubblico sarà `https://NOMEUTENTE.github.io/NOMEREPOSITORY/` dopo l'attivazione, ma non è creato automaticamente da questi file.
+Esegui i test: `node --test tests/logic.test.cjs`. Nessun pacchetto da installare.
 
-## Personalizzazione
-Nel file `index.html`, cerca `const MATERIALS` per modificare i colori, i valori di partenza e i testi delle bobine. Cerca `id="secret-copy"` per personalizzare il messaggio finale.
+## Pubblicazione
+Il repository è privato. GitHub Pages dipende dal piano e dalle impostazioni della proprietà; il caricamento del codice non equivale alla pubblicazione del sito. Non è necessario Lovable. La versione originale rimane nella cronologia Git e nello ZIP già presente.
 
 ## Nota tecnica
-I valori di temperatura sono soltanto indicativi. Verifica le specifiche delle bobine e dell'hotend. Il selettore non può garantire sicurezza o idoneità meccanica di un oggetto stampato.
+Riferimenti generici, non profili garantiti. Verifica prima etichetta, limiti raccomandati dell'hotend reale, compatibilità del piatto e ventilazione. Il modulo applica limiti di prudenza propri e non controlla fisicamente l'hardware. La marca delle due bobine non è nota. I dati dei profili sono salvati solo sul dispositivo, non sincronizzati.
+
+Fonti: [Ender-3 V2 Neo](https://www.creality.com/products/ender-3-v2-neo-3d-printer), [guida PETG](https://www.creality.com/blog/what-is-petg-filament), [guida filamenti](https://store.creality.com/blogs/all/best-filament-for-ender-3-v2-pro-s1).
