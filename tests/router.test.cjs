@@ -1,0 +1,2 @@
+const test=require("node:test");const assert=require("node:assert/strict");const {resolvePage}=require("../router.js");
+test("menu e link diretti risolvono pagine distinte",()=>{for(const page of ["home","materiali","selettore","idee","profilo","diagnosi","manuale","missione"])assert.equal(resolvePage("#"+page),page);assert.equal(resolvePage("#officina"),"profilo");assert.equal(resolvePage("#download-guide"),"manuale");assert.equal(resolvePage("#stampante"),"manuale");assert.equal(resolvePage(""),"home");assert.equal(resolvePage("#inesistente"),"home")});

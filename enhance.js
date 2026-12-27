@@ -1,7 +1,4 @@
-// Officina richiudibile e scelta guidata a passi
-document.addEventListener("click",e=>{const a=e.target.closest('a[href="#profilo"],a[href="#diagnosi"],a[href="#download-guide"],a[href="#stampante"]');if(a)document.getElementById("officina").open=true;const s=e.target.closest('a[href="#selettore"]');if(s)document.getElementById("selector-panel").open=true},true);
-if(location.hash==="#selettore")document.getElementById("selector-panel").open=true;
-if(["#profilo","#diagnosi","#download-guide","#stampante"].includes(location.hash))document.getElementById("officina").open=true;
+// Scelta guidata a passi; la navigazione è gestita dal router.
 (()=>{const f=document.getElementById("selector-form"),box=f.querySelector(".selector-fields"),send=f.querySelector('[type=submit]');
 const steps=[f.querySelector(".purpose-field"),...box.querySelectorAll("label")];let now=0;
 const btn=(t,fn)=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=fn;return b};

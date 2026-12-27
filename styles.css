@@ -121,3 +121,50 @@ a.inline-link,.replay-boot,.text-btn:not(.replay-boot){text-decoration:underline
 .primary,.select-material,.secret-unlock,.secondary{box-shadow:0 5px 12px -5px #0009}
 @media(max-width:480px){.boot-dialog[open]{padding:10px;align-items:safe center}.boot-window{border-radius:14px}.boot-windowbar{padding:9px;gap:7px}.boot-skip{font-size:11px;padding:6px 8px}.boot-content{padding:15px 12px}.terminal-logs{min-height:154px;max-height:174px;font-size:11px}.boot-spool .boot-spool-action{padding:8px;min-height:44px}.boot-content h1{font-size:clamp(1.7rem,7vw,2.2rem)}.topbar nav a{min-height:48px}details>summary::after,.accordion details>summary::after{font-size:11px;padding:6px 8px}}
 @media(max-height:700px){.boot-dialog[open]{align-items:flex-start}.boot-content{padding-top:12px}.boot-content h1{margin:8px 0 12px}.terminal-logs{min-height:140px;max-height:160px}}
+
+/* Site pages, version 3.16 — independent views and a persistent menu. */
+.app-main{max-width:1120px;min-height:calc(100vh - 76px);display:flex;flex-direction:column}
+.app-main>.page-view{width:100%;margin-top:0;padding-top:34px;padding-bottom:24px}
+.app-main>.page-view[hidden],.workshop-menu[hidden]{display:none!important}
+.app-main>footer{margin-top:auto}
+.app-main>.hero{padding-top:48px}
+.hero .dedica{margin-top:10px;font-size:15px;color:#c7cdd6}
+.topbar .main-nav{display:flex;align-items:center;gap:7px}
+.topbar .main-nav a{min-height:46px;padding:9px 13px;border:1px solid #485d6c;background:#202b35;color:#ced6dc;font-weight:650;transition:background .15s,border-color .15s}
+.topbar .main-nav a[aria-current=page]{color:#e5efcc;background:#394a39;border-color:#a1bb8b;box-shadow:inset 0 -2px 0 #d9ecb6}
+.topbar .main-nav a[aria-current=page] .ui-icon{color:#d9ecb6}
+.home-menu{margin-top:34px}
+.home-menu h2{margin-bottom:13px;font-size:clamp(1.3rem,3vw,1.65rem)}
+.home-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.home-card{display:flex;align-items:center;gap:15px;min-height:100px;padding:17px;border-radius:17px;border:1px solid #516373;background:linear-gradient(145deg,#293847,#1d2732);box-shadow:0 10px 24px -16px #000b;transition:transform .15s,border-color .15s}
+.home-card-icon{height:48px;width:48px;display:grid;place-items:center;flex-shrink:0;border:1px solid #ffffff24;background:#465649;border-radius:13px;color:#e3efcc}
+.home-card-icon .ui-icon{width:25px;height:25px}.home-card-text{min-width:0;flex:1}
+.home-card strong{display:block;font-size:18px;line-height:1.2}
+.home-card small{display:block;font-size:13px;color:#c1cbd4;line-height:1.4;margin-top:5px}
+.home-card-arrow{flex-shrink:0;color:#d9ecb6}.home-card-arrow .ui-icon{width:20px;height:20px}
+.card-filament .home-card-icon{background:#463b58;color:#ddc5ff}
+.card-choice .home-card-icon{background:#30483e;color:#bce9bf}
+.card-ideas .home-card-icon{background:#344959;color:#b5e3f7}
+.card-workshop .home-card-icon{background:#51483a;color:#efcf9b}
+.home-card:hover,.home-secret:hover{border-color:#b3ca9d;transform:translateY(-2px)}
+.home-secret{display:flex;align-items:center;gap:12px;padding:13px 15px;margin-top:23px;border:1px solid #6f5885;background:#2c2339;border-radius:14px;min-height:58px;color:#dac4f5;transition:transform .15s,border-color .15s}
+.home-secret>span{display:flex;flex-direction:column;flex:1}.home-secret strong{color:#e8d8ff;font-size:14px}.home-secret small{color:#d3bee7;font-size:12px}
+.home-secret .ui-icon{width:20px;height:20px;flex-shrink:0}
+.workshop-menu{margin:28px 0 0!important;display:grid;gap:12px}
+.workshop-label{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:750;color:#c9d8c4}.workshop-label .ui-icon{width:18px;height:18px}
+.workshop-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:#1a222b;border:1px solid #43515d;border-radius:14px;padding:5px}
+.workshop-nav a{display:flex;justify-content:center;align-items:center;gap:6px;border:1px solid transparent;border-radius:10px;min-height:46px;padding:9px;font-size:14px;font-weight:700;color:#c5d0d9;background:#26333e}
+.workshop-nav a[aria-current=page]{background:#d9ecb6;border-color:#d9ecb6;color:#172117}
+.workshop-nav a[aria-current=page] .nav-label,.workshop-nav a[aria-current=page] .ui-icon{color:#172117}
+.workshop-nav .ui-icon{width:18px;height:18px}
+.workshop-menu+.page-view,.workshop-menu~.page-view[data-page=diagnosi],.workshop-menu~.page-view[data-page=manuale]{padding-top:26px}
+.app-main>.secret-mission{margin-top:34px;padding:24px}
+.portal-collapse{margin-top:15px}.portal-collapse .portal-panel{padding:0;border:0;box-shadow:none;background:none;margin:0}
+.portal-collapse>summary strong{display:flex;align-items:center;gap:8px}
+.portal-collapse>summary .ui-icon{color:var(--accent);width:20px;height:20px}
+.page-link{display:flex;align-items:center;gap:9px;margin-top:14px;justify-content:center;min-height:48px}.page-link .ui-icon{width:18px;height:18px}
+.app-main>.page-view .section-heading{margin-bottom:18px}
+.app-main>.hero h1{max-width:750px}
+@media(min-width:721px) and (max-width:970px){.topbar .main-nav{gap:4px}.topbar .main-nav a{padding:7px;font-size:12px}}
+@media(max-width:720px){.app-main{min-height:calc(100dvh - 130px)}.topbar .main-nav{position:fixed;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;padding:7px 7px calc(7px + env(safe-area-inset-bottom))}.topbar .main-nav a{min-width:0;min-height:55px;padding:5px 2px;gap:3px;border-radius:10px}.topbar .main-nav a .nav-label{font-size:10px!important}.topbar .main-nav a .ui-icon{width:21px;height:21px}.app-main>.page-view{padding-top:24px;padding-bottom:20px}.app-main>.hero{padding-top:26px}.hero .dedica{font-size:14px}.home-menu{margin-top:25px}.home-grid{grid-template-columns:1fr;gap:10px}.home-card{min-height:76px;padding:12px;gap:11px;border-radius:14px}.home-card-icon{width:42px;height:42px;border-radius:11px}.home-card-icon .ui-icon{width:22px;height:22px}.home-card strong{font-size:16px}.home-card small{font-size:12px;margin-top:3px}.home-secret{margin-top:17px}.workshop-menu{margin-top:18px!important;gap:8px}.workshop-nav{gap:4px}.workshop-nav a{min-width:0;font-size:12px;padding:6px 3px;gap:4px}.workshop-nav .ui-icon{width:16px;height:16px}.app-main>.secret-mission{margin-top:22px;padding:16px}.app-main>footer{padding-bottom:10px}}
+@media(prefers-reduced-motion:no-preference){.routed .page-view:not([hidden]){animation:page-in .17s ease-out}@keyframes page-in{from{opacity:.7;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}}
