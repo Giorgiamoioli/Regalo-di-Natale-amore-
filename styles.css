@@ -201,3 +201,8 @@ progress::-webkit-progress-bar{background:#10171e;border-radius:8px}progress::-w
 button,input,textarea,select{font-family:inherit}
 .kicker,.material-tag,details>summary::after,.accordion details>summary::after{font-family:Montserrat,system-ui,sans-serif}
 .boot-windowname,.terminal-label,.terminal-logs,.secret-terminal,pre,code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+
+/* v3.19: every catalog card has an illustrative 5:3 image. */
+.project-image.extra-image{background-image:var(--sheet);background-size:200% 500%;background-position:var(--sprite-x) var(--sprite-y);background-repeat:no-repeat;aspect-ratio:5/3;background-color:#25282c}
+
+.roulette-result .project-image{max-width:380px;border:1px solid #53616d;border-radius:11px;margin:9px 0 11px}
